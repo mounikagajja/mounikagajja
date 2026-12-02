@@ -80,4 +80,13 @@ Full-stack banking app with real-time fraud detection and an AI banking assistan
 **Apps and delivery**
 
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)
-![Docker](https://img.shields.io/badge
+![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?logo=githubactions&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?logo=nextdotjs&logoColor=white)
+
+---
+
+### 📜 Certifications
+
+LLM Engineering with RAG (Coursera) · Fundamentals of MCP (Hugging Face) · Google Cloud ML Engineer path badge · IBM Python for Data Science, AI and Development · IBM Introduction to Data Engineering
